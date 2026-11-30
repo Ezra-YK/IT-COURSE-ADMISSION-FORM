@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Course Admission Form</title>
+    <style>
+        body{
+            background-color: #eaf0f6;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 30px 15px;
+            box-sizing: border-box;
+        }
+
+
+        h1{
+            color: darkblue;
+            text-align: center;
+        }
+        h2{
+            color: darkblue;
+            border-bottom: 3px solid skyblue;
+            padding: 5px;
+        }
+        form{
+            border: 2px non transparent;
+            border-radius: 8px;
+            margin: 10px 300px 10px 300px;
+            background-color: white;
+            padding: 30px;
+        }
+        label{
+            font-size: larger;
+            font-weight: 600;           
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="file"],
+        input[type="date"],
+        input[type="number"]{
+            border: grey 1px solid;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 3px;
+            width: 95%;
+        }
+        select{
+            border: grey 1px solid;
+            padding:8px;
+            margin-top:5px;
+            border-radius: 3px;
+            width:97%
+        }
+        input[type="radio"],
+        input[type="checkbox"]{
+            margin:8px;
+            cursor: pointer;
+        }
+        ::placeholder,textarea{
+            color: grey;
+        }
+        a{
+            color: black;
+        }
+        .a{
+            background-color: darkblue;
+            border-radius: 5px;
+            padding:10px;
+            color: white;
+            border: 3px none white;
+        }
+        .b{
+            background-color: gray;
+            border-radius: 5px;
+            padding: 10px;
+            color:white;
+            border: 3px none white;
+        }
+    </style>
+</head>
+
+
+<body>
+<main>
+    <form>
+        <h1>IT Course Admission Form</h1>
+        <section>
+            <h2> 1. Personal Information</h2>
+            <label>Full Name</label><br>
+            <input type="text" placeholder="Enter your full name">
+            <br><br>
+            <label>Email Address</label><br>
+            <input type="email" placeholder="Enter your email"><br><br>
+            <label>Mobile Number</label><br>
+            <input type="tel" placeholder="Enter 10 digit mobile number"><br><br>
+            <label>Date of Birth</label><br>
+            <input type="date" placeholder="Date of Birth"><br><br>
+            <label>Gender</label><br>
+            <input type="radio" name="G">Male &nbsp;<input type="radio" name="G">Female &nbsp;<input type="radio" name="G">Other<br><br>
+            <label>Upload Profile Photo</label><br>
+            <input type="file">
+        </section>
+        <section>
+            <h2>2. Educational Details</h2>
+            <label>Highest Qualification</label><br>
+            <select>
+                <option>Select Qualification</option>
+                <option>10 <sup>th</sup></option>
+                <option>12 <sup>th</sup></option>
+                <option>Diploma</option>
+                <option>Under Graduate</option>
+                <option>Post Graduate</option>
+            </select><br><br>
+            <label>College Name</label><br>
+            <input type="text" placeholder="Enter college name"><br><br>
+            <label>Year Of Passing</label><br>
+            <input type="number">
+        </section>
+        <section>
+            <h2>3. Course Selection</h2>
+            <label>Select Course</label><br>
+            <select>
+                <option>Choose a Course</option>
+                <option>Java Full Stack</option>
+                <option>Python Full Stack</option>
+                <option>Data Science</option>
+                <option>Data Analytics</option>
+            </select><br><br>
+            <label>Preferred Batch</label><br>
+            <input type="radio" name="P">Weekday &nbsp;<input type="radio" name="P">Weekend<br><br>
+            <label>Learning Mode</label><br>
+            <input type="radio" name="L">Online &nbsp;<input type="radio" name="L">Offline &nbsp;<input type="radio" name="L"> Hybrid <br><br>
+            <label>Technical Skills Known</label><br>
+            <input type="checkbox">HTML &nbsp;&nbsp;&nbsp; <input type="checkbox">CSS &nbsp;&nbsp;&nbsp; <input type="checkbox">Java &nbsp;&nbsp;&nbsp; <input type="checkbox">Python <br><br>
+        </section>
+        <section>
+            <h2>4. Additional Information</h2>
+            <label>Address</label><br>
+            <textarea rows="5" cols="106">Enter Your address</textarea><br><br>
+            <label>Why do you want to join this course?</label><br>
+            <textarea rows="5" cols="106">Write a few lines...</textarea><br><br>
+            <label>Upload Resume (PDF)</label>
+            <input type="file">
+            <input type="checkbox"> I agree to the <a href="#">Terms</a> and <a href="#">Condition</a><br><br>
+            <button type="submit" class="a">Submit Application</button>&nbsp;<button type="reset" class="b">Reset From</button>
+        </section>
+    </form>
+</main>
+</body>
+</html>
